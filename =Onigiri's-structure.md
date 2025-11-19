@@ -30,6 +30,6 @@ The Main Menu is the one where your **Onigiri widgets** and **external add-on wi
 
 <img width="600" height="150" alt="image" src="https://github.com/user-attachments/assets/3fdd0534-cbb2-4907-93d4-2852021ca7fd" />
 
-## Sidebar
+### Sidebar
 
 
