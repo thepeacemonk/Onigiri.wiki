@@ -7,4 +7,5 @@
   <img width="400" height="22" alt="Onigiri divider" src="https://github.com/user-attachments/assets/77958660-41fd-4a43-85df-6c17cda02958" />
 </p>
 
-On the next days, I'll be building this Wiki as a guide, stay tuned!
+* [Onigiri Structure](https://github.com/thepeacemonk/Onigiri/wiki/Onigiri's-structure) – A concise overview of Onigiri’s interface, widgets, deck views, and AirDeck Control editing.
+* 
