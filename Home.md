@@ -10,3 +10,4 @@
 * [Onigiri Structure](https://github.com/thepeacemonk/Onigiri/wiki/Onigiri's-structure) – A concise overview of Onigiri’s interface, widgets, deck views, and AirDeck Control editing.
 * [Onigiri's Settings and Customization](https://github.com/thepeacemonk/Onigiri/wiki/2.-Onigiri's-Settings-&-Customization) - An explanation of how settings work.
 * [Onigiri Games](https://github.com/thepeacemonk/Onigiri/wiki/3.-Onigiri-Gamification-Mode) - A new Gamification Mode to make your studies even better!
+* [Profile and Changelog](https://github.com/thepeacemonk/Onigiri/wiki/4.-Profile-and-Changelog) - Your own profile and the changelogs with easy access.
