@@ -8,4 +8,4 @@
 </p>
 
 * [Onigiri Structure](https://github.com/thepeacemonk/Onigiri/wiki/Onigiri's-structure) – A concise overview of Onigiri’s interface, widgets, deck views, and AirDeck Control editing.
-* 
+* [Onigiri's Settings and Customization](https://github.com/thepeacemonk/Onigiri/wiki/2.-Onigiri's-Settings-&-Customization) - An explanation of how settings work.
